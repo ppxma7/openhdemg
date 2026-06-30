@@ -3,7 +3,7 @@ import numpy as np
 import pandas as pd
 import openhdemg.library as emg
 
-with h5py.File(r'C:\Users\masgh\data\dataforDEMUSE\CANAPI_14TD_TA_L_RAMP_50_REALIGNED_m.mat', 'r') as mat:
+with h5py.File(r'C:\Users\masgh\data\dataforMUEdit\CANAPI_BL08_TA_R_RAMP_50_REALIGNED.otb4_decomp.mat', 'r') as mat:
     sig = mat['signal']
 
     fsamp = float(sig['fsamp'][0, 0])

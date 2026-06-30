@@ -2,6 +2,7 @@
 import openhdemg.library as emg
 
 filename = "CANAPI_14TD_TA_L_RAMP_50_raw"
+#filename = "CANAPI_14TD_TA_L_RAMP_50_raw_with_goodchannels"
 mypath = r"C:\Users\masgh\data\openhdemg_modules"
 # Load raw module
 emgfile = emg.load_openhdemg_module(
